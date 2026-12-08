@@ -9,6 +9,8 @@
 
 #[cfg(feature = "ethernet")]
 pub mod gem;
+#[cfg(feature = "sd")]
+pub mod sdhci;
 #[cfg(feature = "uart")]
 pub mod uart;
 
