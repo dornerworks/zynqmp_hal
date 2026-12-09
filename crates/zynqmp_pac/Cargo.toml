@@ -14,6 +14,7 @@ license = "BSD-2-Clause"
 tock-registers = "0.9.0"
 
 [features]
-default = ["ethernet", "uart"]
+default = ["ethernet", "sd", "uart"]
 ethernet = []
+sd = []
 uart = []

@@ -9,6 +9,7 @@ default-members = []
 resolver ="2"
 members = [
   "crates/eth_phy",
+  "crates/sdmmc",
   "crates/zynqmp_hal",
   "crates/zynqmp_pac",
 ]

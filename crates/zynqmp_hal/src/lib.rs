@@ -7,4 +7,5 @@
 #![no_std]
 
 pub mod gem;
+pub mod sdhci;
 pub mod uart;
